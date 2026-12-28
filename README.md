@@ -25,6 +25,7 @@ Calculatrice web interactive développée en **JavaScript vanilla**, **HTML** et
    ```
 2. Ouvrez le fichier `super_calculatrice.html` dans votre navigateur.
 3. C'est prêt à l'emploi, aucune installation requise.
+4. 4. Live Demo : https://contact94ouattara-png.github.io/super_calculatrice/
 
 ##  Concepts mis en pratique
 
